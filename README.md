@@ -132,6 +132,9 @@ Kemudian jalankan seluruh cell secara berurutan.
 
 ---
 
+## Live demo (Streamlit app)
+https://nolimit-ds-test.streamlit.app/
+
 ## Requirements
 
 * pandas
