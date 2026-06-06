@@ -108,28 +108,6 @@ Topik-topik tersebut diperoleh dari hasil clustering dan proses interpretasi ter
 
 ---
 
-## Struktur Project
-
-```text
-.
-├── data/
-│   └── pedulilindungi_raw.csv
-│
-├── notebook/
-│   └── nolimit_clustering_final.ipynb
-│
-├── output/
-│   ├── clustering_result.csv
-│   ├── cluster_keywords.csv
-│   └── faiss_tweets.index
-│
-├── flowchart.png
-├── requirements.txt
-└── README.md
-```
-
----
-
 ## Menjalankan Project
 
 Clone repository:
