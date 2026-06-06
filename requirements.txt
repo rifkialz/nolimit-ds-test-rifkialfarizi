@@ -1,0 +1,13 @@
+streamlit
+sentence-transformers
+faiss-cpu
+umap-learn
+hdbscan
+plotly
+wordcloud
+scikit-learn
+pandas
+numpy
+matplotlib
+PySastrawi
+seaborn
